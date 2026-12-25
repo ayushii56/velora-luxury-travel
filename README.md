@@ -1,36 +1,111 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# VELORA
 
-## Getting Started
+### The World, Beyond Ordinary.
 
-First, run the development server:
+VELORA is a cinematic travel-discovery experience for curious travellers. Explore extraordinary destinations, considered places to stay, experiences worth travelling for, and editorial stories — all brought together in a calm, image-led interface.
+
+> **A design-led demo, not a booking platform.** Stay prices and ratings are illustrative, and the newsletter form is not connected to a mailing list or email service.
+
+**Repository:** [github.com/ayushii56/velora-luxury-travel](https://github.com/ayushii56/velora-luxury-travel)
+
+---
+
+## Explore
+
+| Page | What you’ll find |
+| --- | --- |
+| `/` | A cinematic introduction, featured escapes, stays, experiences, journal stories, and newsletter form |
+| `/destinations` | Searchable destinations with region filters |
+| `/destinations/[slug]` | Destination story, seasonal notes, gallery, suggested stays, and nearby places |
+| `/stays` | Searchable accommodation collection with stay-style filters and price sorting |
+| `/experiences` | Experiences grouped by travel mood |
+| `/journal` | Editorial cover and story collection |
+| `/journal/[slug]` | Full-length sample travel story |
+| `/about` | VELORA’s point of view and brand story |
+
+## Highlights
+
+- Editorial art direction with a forest, ivory, and champagne palette
+- Full-screen video hero with a photographic fallback
+- Responsive layouts designed for desktop, tablet, and mobile
+- Search, filters, sorting, empty states, and a horizontally scrolling stay collection
+- Animated navigation, loading treatment, scroll reveals, and destination card interactions
+- Newsletter input validation with clear demo-only success feedback
+- Reduced-motion support and accessible form labels
+- Curated destination photography from Unsplash and a hero video from Pexels
+
+## Getting started
+
+### Requirements
+
+- Node.js 20.9 or newer
+- npm
+
+### Install and run locally
 
 ```bash
+git clone https://github.com/ayushii56/velora-luxury-travel.git
+cd velora-luxury-travel
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+npm run start
+```
 
-## Learn More
+The production server runs at [http://localhost:3000](http://localhost:3000).
 
-To learn more about Next.js, take a look at the following resources:
+## Built with
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- [Next.js](https://nextjs.org/) App Router
+- [React](https://react.dev/) and [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS](https://tailwindcss.com/) v4
+- [Framer Motion](https://motion.dev/) for transitions and navigation
+- [Lucide](https://lucide.dev/) icons
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project structure
 
-## Deploy on Vercel
+```text
+src/
+├── app/
+│   ├── about/                  # Brand story
+│   ├── destinations/
+│   │   ├── [slug]/             # Individual destination pages
+│   │   └──                   # Searchable destination collection
+│   ├── experiences/            # Filterable experience collection
+│   ├── journal/
+│   │   ├── [slug]/             # Individual editorial stories
+│   │   └──                   # Journal index
+│   ├── stays/                  # Search, filter, and sort stays
+│   ├── globals.css             # Design system, layouts, and responsive styles
+│   ├── layout.tsx              # Shared metadata and site shell
+│   └── page.tsx                # Homepage
+├── components/
+│   ├── cards.tsx               # Reusable editorial and destination cards
+│   ├── interactive.tsx         # Client-side search, filters, and forms
+│   └── site-shell.tsx          # Navigation, loading screen, and footer
+└── lib/
+    └── content.ts              # Curated destinations, stays, experiences, and stories
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Demo content and integrations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Stays:** Sample properties, nightly rates, and ratings are for illustration only. There is no booking inventory, availability check, or payment flow.
+- **Newsletter:** The form validates the address in the browser. It does not store the email or send a subscription.
+- **Photography and video:** Remote Unsplash and Pexels assets require an internet connection. The homepage video includes a still-image fallback.
+- **Search and filters:** Operate on the included in-memory sample content; there is no backend or external search service.
+
+## Deploy
+
+VELORA can be deployed as a standard Next.js app. For a quick deployment, import the repository into [Vercel](https://vercel.com/new) and use the default Next.js build settings.
+
+## License
+
+No license has been added to this repository yet. All rights remain with their respective owners.
