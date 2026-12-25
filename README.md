@@ -142,3 +142,8 @@ VELORA can be deployed as a standard Next.js app. For a quick deployment, import
 ## License
 
 No license has been added to this repository yet. All rights remain with their respective owners.
+
+## Author
+
+A Pandey
+
